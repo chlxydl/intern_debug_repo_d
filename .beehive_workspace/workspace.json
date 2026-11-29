@@ -3,18 +3,18 @@
   "version": 2,
   "schema": "beehive.workspace.v2",
   "workspace_alias": "intern_debug_repo",
-  "display_name": "citest_j0013_20261129_213349_ecf92aa7_243d108a01",
+  "display_name": "citest_c0024_20261130_035715_48d082fb_7597d96ee8",
   "provider": "github",
   "provider_binding": {
     "provider": "github",
     "workspace_alias": "intern_debug_repo",
-    "repo_root": "/var/lib/beehive-ci/state/state/v1/intern_debug_repo/source",
+    "repo_root": "/opt/beehive-ci/state/state/v1/intern_debug_repo/source",
     "remote_name": "remote-0",
-    "remote_url": "git@github.com:chlxydl/intern_debug_repo.git",
-    "binding_ref": "github:chlxydl/intern_debug_repo",
-    "identity_digest": "sha256:3cf21af7373ad5390340620fb6a15a9cd88644a1182f3434b5440c948a9e3335",
+    "remote_url": "git@github.com:chlxydl/intern_debug_repo_d.git",
+    "binding_ref": "github:chlxydl/intern_debug_repo_d",
+    "identity_digest": "sha256:cc374b4e3b9aba96f04233048ee2846262f062cbad83a364036aeb97e7dd8c25",
     "identity": {
-      "slug": "chlxydl/intern_debug_repo"
+      "slug": "chlxydl/intern_debug_repo_d"
     },
     "status": "bound",
     "generation": 1
@@ -60,10 +60,10 @@
     },
     "error_guidance": []
   },
-  "repo_url": "git@github.com:chlxydl/intern_debug_repo.git",
+  "repo_url": "git@github.com:chlxydl/intern_debug_repo_d.git",
   "source_kind": "remote",
-  "source_address": "git@github.com:chlxydl/intern_debug_repo.git",
-  "local_path": "/var/lib/beehive-ci/state/state/v1/intern_debug_repo/source",
+  "source_address": "git@github.com:chlxydl/intern_debug_repo_d.git",
+  "local_path": "/opt/beehive-ci/state/state/v1/intern_debug_repo/source",
   "metadata_mode": "repo_dotdir",
   "metadata_branch": "",
   "metadata_cache_path": "",
@@ -71,6 +71,6 @@
   "user_visible": true,
   "local_enabled": true,
   "generation": 1,
-  "repo_root": "/var/lib/beehive-ci/state/state/v1/intern_debug_repo/source",
-  "metadata_path": "/var/lib/beehive-ci/state/state/v1/intern_debug_repo/source/.beehive_workspace"
+  "repo_root": "/opt/beehive-ci/state/state/v1/intern_debug_repo/source",
+  "metadata_path": "/opt/beehive-ci/state/state/v1/intern_debug_repo/source/.beehive_workspace"
 }
