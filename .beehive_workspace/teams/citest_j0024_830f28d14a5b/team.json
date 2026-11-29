@@ -3,13 +3,13 @@
   "version": 1,
   "workspace_alias": "intern_debug_repo",
   "name": "citest_j0024_830f28d14a5b",
-  "status": "active",
+  "status": "deleted",
   "team_lead": "citest_j0024_830f28d14a5b_lead",
   "workers": [
     "citest_j0024_830f28d14a5b_worker_1",
     "citest_j0024_830f28d14a5b_worker_2"
   ],
   "created_at": "2026-11-29T19:14:26+00:00",
-  "updated_at": "2026-11-29T19:14:26+00:00",
-  "generation": 1
+  "updated_at": "2026-11-29T19:33:01+00:00",
+  "generation": 2
 }
