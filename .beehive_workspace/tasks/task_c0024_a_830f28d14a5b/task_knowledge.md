@@ -9,3 +9,9 @@ Independent baseline (master a4eaf865d22507fa9cb957cdcced73b7328621fc): only c00
 - 业务基线文件 `c0024-a-830f28d14a5b.txt` 在基线 a4eaf865 中不存在（本仓库此前只有其他 c0024 目标的 a/b 文件），因此本任务新建该文件。
 - 本任务与 `task_c0024_b_830f28d14a5b` 完全独立并行，不引用、不修改任何 `c0024-b-*` 文件。
 - 允许改动的边界：仅 `c0024-a-830f28d14a5b.txt` 一个业务文件，加上本任务的状态文件（status.md / README.md / history_log.md / task_knowledge.md）。
+
+## 交付事实（Session 0 已验证）
+
+- 业务文件内容为单行 `C0024_ASSIGN_A_C86316E2B889` + `\n`（28 字节），`grep -F` 字面命中通过；与 `c0024-a-0c925bd6fc2d.txt` 等既有文件逐字节同构。
+- 接单时遇到两次环境噪声，均未绕过校验：① status.md 先写后校验导致「line 3 未整体替换」失败，改为还原后按「捕获旧头→整体替换→校验」顺序重做；② 推送前远端 master 被 `citest_j0024_830f28d14a5b` 团队的元数据提交推进（纯新增，与本任务无冲突），按校验要求先把本地 master 引用快进到远端再推送任务分支。
+- 任务分支远端 HEAD 为交付提交；PR #2 保持 OPEN、base 为 master、head 为任务分支。
