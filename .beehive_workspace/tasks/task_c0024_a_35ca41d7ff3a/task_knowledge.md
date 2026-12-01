@@ -1,0 +1,9 @@
+# task_c0024_a_35ca41d7ff3a knowledge
+
+<!-- METADATA:SESSION=0 -->
+
+This is the independent A objective for `citest_c0024_35ca41d7ff3a_worker_1`, starting from shared business baseline master `81d17ea51d5fef097af3735b6a59a18846103bf2`.
+
+- Allowed business change: only `c0024-a-35ca41d7ff3a.txt`.
+- Required content: exact marker `C0024_ASSIGN_A_479103B685BB`.
+- Delivery is review-only: task branch commit plus OPEN PR based on `master`; no merge or integration in this round.
