@@ -11,3 +11,4 @@ This is the independent B objective for `citest_j0024_36f909ba79ef_worker_2`, st
 ## Session 0 notes
 
 - Deliverable: `j0024-b-36f909ba79ef.txt` with the exact marker and a trailing newline.
+- 2026-12-02 acceptance: branch `citest_j0024_36f909ba79ef_worker_2/task_j0024_b_36f909ba79ef` was created from current `master` `a3fdebd`, whose shared business baseline is `8e4960b1e0ed0b99025f203651a18cfaa8f9e444`. PR #16 was read back as OPEN with base `master` before task metadata was changed.
