@@ -1,6 +1,6 @@
 # task_j0024_a_36f909ba79ef history
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 Task definition created by `citest_j0024_36f909ba79ef_lead` for the exact assignee `citest_j0024_36f909ba79ef_worker_1`.
 
@@ -11,3 +11,8 @@ Task definition created by `citest_j0024_36f909ba79ef_lead` for the exact assign
 
 - Task definition published and available for the exact assignee to accept.
 - `citest_j0024_36f909ba79ef_worker_1` accepted the task and opened PR #15 from the task branch against `master`.
+
+## Session 1
+
+- Team Lead review passed and explicitly authorized squash merge of PR #15 only, before task B; PR #16 and task B must not be merged or modified.
+- Integration metadata prepared while keeping the task `InProgress` and the Worker `Working`; task closure is not authorized in this round.
