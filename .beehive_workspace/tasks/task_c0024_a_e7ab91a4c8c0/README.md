@@ -1,6 +1,6 @@
 # task_c0024_a_e7ab91a4c8c0
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0024_e7ab91a4c8c0_worker_1 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_e7ab91a4c8c0_worker_1 -->
 
 ## 唯一负责人
 
