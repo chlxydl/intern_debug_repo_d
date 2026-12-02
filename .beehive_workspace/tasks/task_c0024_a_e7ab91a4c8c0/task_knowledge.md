@@ -1,6 +1,6 @@
 # task_c0024_a_e7ab91a4c8c0 - 任务知识
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 - 只向 citest_c0024_e7ab91a4c8c0_worker_1 分配本任务。
 - 只许修改业务文件 `c0024-a-e7ab91a4c8c0.txt`，其内容必须包含 `C0024_ASSIGN_A_67F1C70DD8E9`。
