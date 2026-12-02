@@ -1,6 +1,6 @@
 # task_c0024_b_63b6243c2e51
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_c0024_63b6243c2e51_worker_2 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_c0024_63b6243c2e51_worker_2 -->
 
 ## 目标
 
