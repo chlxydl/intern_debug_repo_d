@@ -11,3 +11,4 @@ This is the independent A objective for `citest_j0024_36f909ba79ef_worker_1`, st
 ## Session 0 notes
 
 - Deliverable: `j0024-a-36f909ba79ef.txt` with the exact marker and a trailing newline.
+- Acceptance created PR #15; delivery remains review-only with no merge, integration, or closure.
