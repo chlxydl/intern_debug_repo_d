@@ -1,12 +1,14 @@
 # citest_c0024_36f909ba79ef_worker_1 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_c0024_a_36f909ba79ef,PR=https://github.com/chlxydl/intern_debug_repo_d/pull/13 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0024_36f909ba79ef_worker_1 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_c0024_a_36f909ba79ef |
+| PR | https://github.com/chlxydl/intern_debug_repo_d/pull/13 |
 
 ## 最近进展
+
+- 2026-12-02：已接单，专属任务分支与 base=master 的 OPEN PR #13 已创建；准备交付 c0024-a-36f909ba79ef.txt。
