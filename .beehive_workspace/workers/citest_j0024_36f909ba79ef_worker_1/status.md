@@ -1,12 +1,14 @@
 # citest_j0024_36f909ba79ef_worker_1 - 状态
 
-<!-- METADATA:STATUS=Idle,TASK=,PR= -->
+<!-- METADATA:STATUS=Working,TASK=task_j0024_a_36f909ba79ef,PR=https://github.com/chlxydl/intern_debug_repo_d/pull/15 -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_j0024_36f909ba79ef_worker_1 |
-| Status | Idle |
-| Current Task |  |
-| PR | N/A |
+| Status | Working |
+| Current Task | task_j0024_a_36f909ba79ef |
+| PR | https://github.com/chlxydl/intern_debug_repo_d/pull/15 |
 
 ## 最近进展
+- 已接受 A 任务并创建任务分支与 OPEN PR #15。
+- Session 1：审查通过并获授权对 PR #15 执行 squash merge；仅处理 A，任务保持 Working。
