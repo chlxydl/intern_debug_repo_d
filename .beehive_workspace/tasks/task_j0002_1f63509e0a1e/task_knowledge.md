@@ -9,3 +9,5 @@
 本次构建检查使用 `git diff --check`，结果为 PASS（退出码 0）。项目没有独立文档生成脚本，因此同时执行 Markdown 标题层级、列表格式、局部链接与空白检查，结果为 PASS（标题 4 个、链接 0 个、行数 136）。
 
 任务分支：`citest_j0002_worker_1f63509e0a1e/task_j0002_1f63509e0a1e`；PR：https://github.com/chlxydl/intern_debug_repo_d/pull/17。
+
+任务 README 的合法状态值为 `Completed`、`InProgress`、`Open`；PR 等待 review 期间使用 `InProgress`。
