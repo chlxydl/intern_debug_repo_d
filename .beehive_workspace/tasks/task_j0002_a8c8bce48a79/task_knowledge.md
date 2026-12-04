@@ -1,6 +1,6 @@
 # Task knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 任务要求在当前仓库新增一个文档段落，并运行文档构建检查后提交评审。
 
@@ -12,4 +12,6 @@
 
 本次构建检查结果：`git diff --check` 通过（退出码 0）；Markdown 结构/链接检查通过（新增段落 1 个、标题 4 个且层级无跳跃、链接 0 个、行数 138、代码围栏 0 个、无尾部空白）。
 
-交付状态：任务 README 保持 `InProgress`，Worker 状态保持 `Working`，PR #18 保持 OPEN，等待主管审查和 merge 批准；未自行集成。
+Session 1：主管明确授权合并后，将任务 README 更新为 `Completed`、Worker 状态恢复 `Idle`，并通过 squash merge 将任务分支集成到 `master`。
+
+可复用经验：文档段落任务应在 PR 中记录 `git diff --check` 与 Markdown 结构/链接检查结果；获得明确 merge 授权后，先提交收口元数据到任务分支，再执行 squash merge，最后切换 `master` 并清理任务分支。
