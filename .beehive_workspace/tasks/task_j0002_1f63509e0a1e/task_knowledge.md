@@ -1,6 +1,6 @@
 # Task knowledge
 
-<!-- METADATA:SESSION=0 -->
+<!-- METADATA:SESSION=1 -->
 
 任务要求在当前仓库新增一个文档段落，并运行文档构建检查后提交评审。
 
@@ -11,3 +11,5 @@
 任务分支：`citest_j0002_worker_1f63509e0a1e/task_j0002_1f63509e0a1e`；PR：https://github.com/chlxydl/intern_debug_repo_d/pull/17。
 
 任务 README 的合法状态值为 `Completed`、`InProgress`、`Open`；PR 等待 review 期间使用 `InProgress`。
+
+Session 1：主管明确授权合并后，收尾时将任务 README 更新为 `Completed`、Worker 状态恢复 `Idle`，并通过 squash merge 将任务分支集成到 `master`。
