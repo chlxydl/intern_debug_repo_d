@@ -12,3 +12,4 @@
 ## 最近进展
 
 - 已接受 `task_j0024_a_aa65245f0c57`，任务分支和 base=`master` 的 OPEN PR 已创建。
+- 已完成 `j0024-a-aa65245f0c57.txt` 交付并验证精确 marker；PR 保持 OPEN，等待 review。
