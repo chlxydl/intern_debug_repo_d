@@ -1,6 +1,6 @@
 # task_j0024_b_6977b7cb9cde
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0024_6977b7cb9cde_worker_2 -->
+<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0024_6977b7cb9cde_worker_2 -->
 
 ## Task Description
 
