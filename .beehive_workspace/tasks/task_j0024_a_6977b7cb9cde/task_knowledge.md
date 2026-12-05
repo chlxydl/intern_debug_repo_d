@@ -8,19 +8,20 @@ This is the independent A objective for `citest_j0024_6977b7cb9cde_worker_1`, st
 - Required content: exact marker `J0024_ASSIGN_A_022712ECCFE1`.
 - Delivery is review-only: task branch commit plus OPEN PR based on `master`; no merge or integration in this round.
 
-## Session 0 notes
+## Session 0
+
+**Notes**
 
 - Deliverable: `j0024-a-6977b7cb9cde.txt` with the exact marker.
 - Report delivery to the Team Lead by peer message with task identifier, branch HEAD commit, and PR URL.
 
-## Session 0 acceptance
+**Acceptance**
 
 - Accepted by `citest_j0024_6977b7cb9cde_worker_1`.
 - Delivery branch: `citest_j0024_6977b7cb9cde_worker_1/task_j0024_a_6977b7cb9cde`.
 - PR: https://github.com/chlxydl/intern_debug_repo_d/pull/22 (OPEN, base `master`).
-- Next: create only `j0024-a-6977b7cb9cde.txt` with marker `J0024_ASSIGN_A_022712ECCFE1`.
 
-## Session 0 delivery
+**Delivery**
 
 - `j0024-a-6977b7cb9cde.txt` contains the exact marker `J0024_ASSIGN_A_022712ECCFE1`.
 - Delivery commit: `e76af0c8cc1cb7f7425684a538778932a5b891cf`.

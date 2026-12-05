@@ -6,18 +6,20 @@ Task definition created by `citest_j0024_6977b7cb9cde_lead` for the exact assign
 
 ## Session 0
 
+**Task definition**
+
 - Shared business baseline: master `80084117b3e6968d2f7b024e6140ff18981a11c1`.
 - Scope: only `j0024-a-6977b7cb9cde.txt`; exact marker `J0024_ASSIGN_A_022712ECCFE1`.
 - Task definition published and available for the exact assignee to accept.
 
-## Session 0 acceptance
+**Acceptance**
 
 - `citest_j0024_6977b7cb9cde_worker_1` accepted the task from Team Lead.
 - Task branch: `citest_j0024_6977b7cb9cde_worker_1/task_j0024_a_6977b7cb9cde`.
 - PR: https://github.com/chlxydl/intern_debug_repo_d/pull/22 (OPEN, base `master`).
-- Working state recorded; implementation and delivery follow on the task branch.
+- Working state recorded; implementation and delivery followed on the task branch.
 
-## Session 0 delivery
+**Delivery**
 
 - Added only `j0024-a-6977b7cb9cde.txt` with exact marker `J0024_ASSIGN_A_022712ECCFE1`.
 - Delivery commit: `e76af0c8cc1cb7f7425684a538778932a5b891cf`.
