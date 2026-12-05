@@ -19,3 +19,9 @@ This is the independent A objective for `citest_j0024_6977b7cb9cde_worker_1`, st
 - Delivery branch: `citest_j0024_6977b7cb9cde_worker_1/task_j0024_a_6977b7cb9cde`.
 - PR: https://github.com/chlxydl/intern_debug_repo_d/pull/22 (OPEN, base `master`).
 - Next: create only `j0024-a-6977b7cb9cde.txt` with marker `J0024_ASSIGN_A_022712ECCFE1`.
+
+## Session 0 delivery
+
+- `j0024-a-6977b7cb9cde.txt` contains the exact marker `J0024_ASSIGN_A_022712ECCFE1`.
+- Delivery commit: `e76af0c8cc1cb7f7425684a538778932a5b891cf`.
+- PR https://github.com/chlxydl/intern_debug_repo_d/pull/22 is OPEN with base `master` and awaits review.
