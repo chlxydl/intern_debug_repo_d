@@ -12,3 +12,10 @@ This is the independent A objective for `citest_j0024_6977b7cb9cde_worker_1`, st
 
 - Deliverable: `j0024-a-6977b7cb9cde.txt` with the exact marker.
 - Report delivery to the Team Lead by peer message with task identifier, branch HEAD commit, and PR URL.
+
+## Session 0 acceptance
+
+- Accepted by `citest_j0024_6977b7cb9cde_worker_1`.
+- Delivery branch: `citest_j0024_6977b7cb9cde_worker_1/task_j0024_a_6977b7cb9cde`.
+- PR: https://github.com/chlxydl/intern_debug_repo_d/pull/22 (OPEN, base `master`).
+- Next: create only `j0024-a-6977b7cb9cde.txt` with marker `J0024_ASSIGN_A_022712ECCFE1`.
