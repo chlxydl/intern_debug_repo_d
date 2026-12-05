@@ -1,6 +1,6 @@
 # task_j0024_a_aa65245f0c57
 
-<!-- METADATA:STATUS=Open,ASSIGNEE=citest_j0024_aa65245f0c57_worker_1 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0024_aa65245f0c57_worker_1 -->
 
 ## Task Description
 
