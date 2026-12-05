@@ -2,7 +2,7 @@
 
 <!-- METADATA:SESSION=0 -->
 
-This is the independent B objective for `citest_j0024_6977b7cb9cde_worker_2`, starting from shared business baseline master `976da43a7e9a2de1ee113e4fa887627ef847c559`.
+This is the independent B objective for `citest_j0024_6977b7cb9cde_worker_2`, starting from shared business baseline master `80084117b3e6968d2f7b024e6140ff18981a11c1`.
 
 - Allowed business change: only `j0024-b-6977b7cb9cde.txt`.
 - Required content: exact marker `J0024_ASSIGN_B_2E52FD7CADB1`.

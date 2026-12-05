@@ -4,7 +4,7 @@
 
 ## Task Description
 
-Deliver the independent B business objective from the shared business baseline master `976da43a7e9a2de1ee113e4fa887627ef847c559`.
+Deliver the independent B business objective from the shared business baseline master `80084117b3e6968d2f7b024e6140ff18981a11c1`.
 
 ## Requirements
 
