@@ -1,6 +1,6 @@
 # task_j0024_b_a8078562cdd6
 
-<!-- METADATA:STATUS=InProgress,ASSIGNEE=citest_j0024_a8078562cdd6_worker_2 -->
+<!-- METADATA:STATUS=Completed,ASSIGNEE=citest_j0024_a8078562cdd6_worker_2 -->
 
 ## Task Description
 
