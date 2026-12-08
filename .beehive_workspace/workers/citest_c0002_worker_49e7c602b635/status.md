@@ -1,15 +1,14 @@
 # citest_c0002_worker_49e7c602b635 - 状态
 
-<!-- METADATA:STATUS=Working,TASK=task_c0002_49e7c602b635,PR=https://github.com/chlxydl/intern_debug_repo_d/pull/30 -->
+<!-- METADATA:STATUS=Idle,TASK=,PR=N/A -->
 
 | 字段 | 值 |
 |------|-----|
 | Name | citest_c0002_worker_49e7c602b635 |
-| Status | Working |
-| Current Task | task_c0002_49e7c602b635 |
-| PR | https://github.com/chlxydl/intern_debug_repo_d/pull/30 |
+| Status | Idle |
+| Current Task |  |
+| PR | N/A |
 
 ## 最近进展
-- 2026-12-08：已接受任务并创建开放 PR #30；正在准备文档段落与构建检查。
-- 2026-12-08：已在 `README.md` 新增一个文档段落；`git diff --check` 退出码为 0、无输出，Markdown 结构复核通过。
-- 本次仅更新 `README.md` 的“文档构建验证”章节以及本任务的四份状态 metadata，不自行 merge。
+- 2026-12-08：主管明确授权审查并集成 task_c0002_49e7c602b635；PR #30 的范围与检查记录已复核。
+- 2026-12-08：Session 1 收尾记录已发布至任务分支，执行授权 squash merge 后 Worker 恢复 Idle，可接受下一项工作。
