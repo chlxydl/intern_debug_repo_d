@@ -1,0 +1,6 @@
+# J0024 Assignment A
+
+Task: task_j0024_a_c009dd72e208
+Business baseline: 792078a2c5e628d7ad8367e9ed28ede5e4b0c87c
+
+Marker: J0024_ASSIGN_A_26C5936A303A
