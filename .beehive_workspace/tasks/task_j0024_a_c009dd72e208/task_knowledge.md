@@ -8,3 +8,4 @@ This is the independent A objective for `citest_j0024_c009dd72e208_worker_1`, st
 - Required content: exact marker `J0024_ASSIGN_A_26C5936A303A`.
 - Delivery is review-only: task branch commit plus OPEN PR based on `master`; no merge or integration in this round.
 - The task must remain independent of the B task and must not include spillover business changes.
+- Acceptance state: Working on branch `citest_j0024_c009dd72e208_worker_1/task_j0024_a_c009dd72e208`, tracked by OPEN PR #29.
